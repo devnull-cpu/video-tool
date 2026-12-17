@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How LLMs Work</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stageWrap">
+  <div id="stage" role="img" aria-label="Animated explainer: how large language models work">
+    <div id="scenes"></div>
+    <div id="wipe" aria-hidden="true"><div class="wa"></div><div class="wb"></div></div>
+    <div id="captions" aria-live="off"><div id="capText"></div></div>
+  </div>
+  <button id="startOverlay" aria-label="Play"><span><svg viewBox="0 0 24 24"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor"/></svg></span></button>
+</div>
+<div id="bar">
+  <button id="playBtn" aria-label="Play"></button>
+  <div id="scrub" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="scrubFill"></div><div id="scrubKnob"></div></div>
+  <span id="time">0:00 / 0:00</span>
+  <span id="chapter"></span>
+  <button id="ccBtn" aria-pressed="true" title="Captions (C)">CC</button>
+</div>
+<audio id="narration" preload="auto"></audio>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="icons.js"></script>
+<script src="kit.js"></script>
+<script src="scenes/s1_intro.js"></script>
+<script src="scenes/s2_tokens.js"></script>
+<script src="scenes/s3_training.js"></script>
+<script src="scenes/s4_generate.js"></script>
+<script src="scenes/s5_attention.js"></script>
+<script src="scenes/s6_wrong.js"></script>
+<script src="scenes/s7_summary.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
